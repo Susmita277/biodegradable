@@ -1,9 +1,7 @@
      <div class="bg-white rounded-3xl fit p-5 flex flex-col items-center relative border border-gray-200">
          <a href="">
              <div class="h-[200px] cursor-pointer rounded-xl overflow-hidden">
-                 <img src="https://img.magnific.com/premium-psd/3d-paper-bag-recycle-save-planet-energy-concept-icon-isolated-white-background-3d-rendering-illustration-clipping-path_696265-1745.jpg?w=1500"
-                     class="object-cover 
-                    w-full h-full">
+                 <img src="">
              </div>
          </a>
          <div class=" mt-2 ">

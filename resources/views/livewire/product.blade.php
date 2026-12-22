@@ -67,12 +67,12 @@
                     <div wire:key="product-{{ $product->id }}" class="bg-white rounded-3xl p-5 flex flex-col items-center relative border border-gray-200 hover:border-[#389436] transition">
                         <a href="{{ route('products.show', $product) }}" class="w-full">
                         <div class="h-[200px] cursor-pointer rounded-xl overflow-hidden">
-                            <img src="https://img.magnific.com/premium-psd/3d-paper-bag-recycle-save-planet-energy-concept-icon-isolated-white-background-3d-rendering-illustration-clipping-path_696265-1745.jpg?w=1500"
+                            <img src="{{ $product->image ? asset('storage/'.$product->image) : '' }}"
                                 class="object-cover w-full h-full">
                         </div>
                     </a>
                     <div class="mt-2 w-full">
-                        <h3 class="text-lg font-medium font-poppins text-center truncate">Wooden Cutlery Set</h3>
+                        <h3 class="text-lg font-medium font-poppins text-center truncate">{{$product->name}}</h3>
                         <h4 class="font-bold text-md font-poppins text-highlight text-center">
                          NPR.{{ number_format($product->price, 0) }} <span class="text-gray-500">/{{$product->unit}}</span>
                         </h4>
